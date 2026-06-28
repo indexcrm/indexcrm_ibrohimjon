@@ -1,0 +1,507 @@
+Watching for file changes with StatReloader
+2026-06-27 19:57:41,188 INFO django.utils.autoreload Watching for file changes with StatReloader
+C:\Users\Windows\Desktop\indexcrm-master\.venv\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 23 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+[27/Jun/2026 20:01:59] "GET /api/v1/accounts/me/ HTTP/1.1" 200 775
+[27/Jun/2026 20:01:59] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:02:00] "GET /api/v1/products/?ordering=name&is_active=true HTTP/1.1" 200 21025
+[27/Jun/2026 20:02:54] "GET /api/v1/accounts/me/ HTTP/1.1" 200 775
+[27/Jun/2026 20:02:54] "GET /api/v1/products/?ordering=name&is_active=true HTTP/1.1" 200 21025
+[27/Jun/2026 20:02:54] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:03:54] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:04:54] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:05:54] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:06:47] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:07:24] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:08:15] "GET /api/v1/accounts/me/ HTTP/1.1" 200 775
+[27/Jun/2026 20:08:15] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:08:16] "GET /api/v1/products/?ordering=name&is_active=true HTTP/1.1" 200 21025
+[27/Jun/2026 20:08:34] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:08:38] "GET /api/v1/accounts/me/ HTTP/1.1" 200 775
+[27/Jun/2026 20:08:38] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:08:38] "GET /api/v1/products/?ordering=name&is_active=true HTTP/1.1" 200 21025
+[27/Jun/2026 20:09:00] "GET /api/v1/products/?ordering=name&is_active=true HTTP/1.1" 200 21025
+[27/Jun/2026 20:09:06] "GET /api/v1/accounts/me/ HTTP/1.1" 200 775
+[27/Jun/2026 20:09:06] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:09:07] "GET /api/v1/products/?ordering=name&is_active=true HTTP/1.1" 200 21025
+[27/Jun/2026 20:09:56] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:12:07] "POST /api/v1/auth/token/ HTTP/1.1" 401 63
+C:\Users\Windows\Desktop\indexcrm-master\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 23 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+[27/Jun/2026 20:12:16] "POST /api/v1/auth/token/ HTTP/1.1" 200 582
+[27/Jun/2026 20:12:16] "GET /api/v1/accounts/me/ HTTP/1.1" 200 775
+[27/Jun/2026 20:12:18] "GET /api/v1/reports/cashier-performance/?date_from=2026-06-27&date_to=2026-06-27 HTTP/1.1" 200 164
+[27/Jun/2026 20:12:18] "GET /api/v1/cashier-shifts/?ordering=-opened_at HTTP/1.1" 200 528
+[27/Jun/2026 20:12:18] "GET /api/v1/reports/dashboard/ HTTP/1.1" 200 4621
+[27/Jun/2026 20:12:21] "GET /api/v1/accounts/me/ HTTP/1.1" 200 775
+[27/Jun/2026 20:12:21] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:12:21] "GET /api/v1/products/?ordering=name&is_active=true HTTP/1.1" 200 21025
+[27/Jun/2026 20:13:15] "GET /api/v1/reports/cashier-performance/?date_from=2026-06-27&date_to=2026-06-27 HTTP/1.1" 200 164
+[27/Jun/2026 20:13:15] "GET /api/v1/cashier-shifts/?ordering=-opened_at HTTP/1.1" 200 528
+[27/Jun/2026 20:13:16] "GET /api/v1/reports/dashboard/ HTTP/1.1" 200 4621
+[27/Jun/2026 20:13:29] "GET /api/v1/accounts/me/ HTTP/1.1" 200 775
+[27/Jun/2026 20:13:29] "OPTIONS /api/v1/reports/daily-sales/?day=2026-06-27 HTTP/1.1" 200 0
+[27/Jun/2026 20:13:29] "OPTIONS /api/v1/sales/?ordering=-sale_date HTTP/1.1" 200 0
+[27/Jun/2026 20:13:29] "OPTIONS /api/v1/reports/best-selling-products/?date_from=2026-05-31&date_to=2026-06-27&limit=10 HTTP/1.1" 200 0
+[27/Jun/2026 20:13:29] "GET /api/v1/reports/daily-sales/?day=2026-06-27 HTTP/1.1" 200 198
+[27/Jun/2026 20:13:29] "GET /api/v1/reports/best-selling-products/?date_from=2026-05-31&date_to=2026-06-27&limit=10 HTTP/1.1" 200 1696
+[27/Jun/2026 20:13:29] "GET /api/v1/sales/?ordering=-sale_date HTTP/1.1" 200 39876
+[27/Jun/2026 20:13:32] "GET /api/v1/accounts/me/ HTTP/1.1" 200 775
+[27/Jun/2026 20:13:32] "GET /api/v1/reports/cashier-performance/?date_from=2026-06-27&date_to=2026-06-27 HTTP/1.1" 200 164
+[27/Jun/2026 20:13:32] "GET /api/v1/cashier-shifts/?ordering=-opened_at HTTP/1.1" 200 528
+[27/Jun/2026 20:13:32] "GET /api/v1/reports/dashboard/ HTTP/1.1" 200 4621
+[27/Jun/2026 20:13:37] "GET /api/v1/accounts/me/ HTTP/1.1" 200 775
+[27/Jun/2026 20:13:37] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:13:37] "GET /api/v1/products/?ordering=name&is_active=true HTTP/1.1" 200 21025
+[27/Jun/2026 20:13:46] "GET /api/v1/accounts/me/ HTTP/1.1" 200 775
+[27/Jun/2026 20:13:46] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:13:46] "GET /api/v1/products/?ordering=name&is_active=true HTTP/1.1" 200 21025
+[27/Jun/2026 20:14:05] "GET /api/v1/reports/cashier-performance/?date_from=2026-06-27&date_to=2026-06-27 HTTP/1.1" 200 164
+[27/Jun/2026 20:14:05] "GET /api/v1/cashier-shifts/?ordering=-opened_at HTTP/1.1" 200 528
+[27/Jun/2026 20:14:05] "GET /api/v1/reports/dashboard/ HTTP/1.1" 200 4621
+[27/Jun/2026 20:14:32] "GET /api/v1/reports/cashier-performance/?date_from=2026-06-27&date_to=2026-06-27 HTTP/1.1" 200 164
+[27/Jun/2026 20:14:32] "GET /api/v1/cashier-shifts/?ordering=-opened_at HTTP/1.1" 200 528
+[27/Jun/2026 20:14:32] "GET /api/v1/reports/dashboard/ HTTP/1.1" 200 4621
+[27/Jun/2026 20:14:39] "GET /api/v1/accounts/me/ HTTP/1.1" 200 775
+[27/Jun/2026 20:14:39] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:14:39] "GET /api/v1/products/?ordering=name&is_active=true HTTP/1.1" 200 21025
+[27/Jun/2026 20:15:19] "GET /api/v1/accounts/me/ HTTP/1.1" 200 775
+[27/Jun/2026 20:15:19] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:15:20] "GET /api/v1/products/?ordering=name&is_active=true HTTP/1.1" 200 21025
+[27/Jun/2026 20:15:25] "GET /api/v1/reports/cashier-performance/?date_from=2026-06-27&date_to=2026-06-27 HTTP/1.1" 200 164
+[27/Jun/2026 20:15:25] "GET /api/v1/cashier-shifts/?ordering=-opened_at HTTP/1.1" 200 528
+[27/Jun/2026 20:15:25] "GET /api/v1/reports/dashboard/ HTTP/1.1" 200 4621
+[27/Jun/2026 20:16:00] "GET /api/v1/accounts/me/ HTTP/1.1" 200 775
+[27/Jun/2026 20:16:00] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:16:00] "GET /api/v1/products/?ordering=name&is_active=true HTTP/1.1" 200 21025
+[27/Jun/2026 20:17:00] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:17:23] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:18:14] "GET /api/v1/accounts/me/ HTTP/1.1" 200 775
+[27/Jun/2026 20:18:14] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:18:14] "GET /api/v1/products/?ordering=name&is_active=true HTTP/1.1" 200 21025
+[27/Jun/2026 20:18:24] "GET /api/v1/accounts/me/ HTTP/1.1" 200 775
+[27/Jun/2026 20:18:24] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:18:24] "GET /api/v1/products/?ordering=name&is_active=true HTTP/1.1" 200 21025
+[27/Jun/2026 20:19:24] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:19:52] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:19:52] "GET /api/v1/warehouses/?branch=a77640d0-5275-4d32-ab10-8621c3f9e299&is_active=true&ordering=name HTTP/1.1" 200 310
+[27/Jun/2026 20:19:52] "GET /api/v1/products/?ordering=name&is_active=true HTTP/1.1" 200 21025
+[27/Jun/2026 20:19:55] "GET /api/v1/accounts/me/ HTTP/1.1" 200 775
+[27/Jun/2026 20:19:55] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:19:55] "GET /api/v1/products/?ordering=name&is_active=true HTTP/1.1" 200 21025
+[27/Jun/2026 20:20:15] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:21:15] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:22:15] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:22:24] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:22:56] "GET /api/v1/accounts/me/ HTTP/1.1" 200 775
+[27/Jun/2026 20:22:56] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:22:56] "GET /api/v1/products/?ordering=name&is_active=true HTTP/1.1" 200 21025
+[27/Jun/2026 20:23:41] "OPTIONS /api/v1/sales/ HTTP/1.1" 200 0
+[27/Jun/2026 20:23:41] "POST /api/v1/sales/ HTTP/1.1" 400 161
+[27/Jun/2026 20:23:56] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:24:56] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:25:31] "GET /api/v1/accounts/me/ HTTP/1.1" 200 775
+[27/Jun/2026 20:25:31] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:25:31] "GET /api/v1/products/?ordering=name&is_active=true HTTP/1.1" 200 21025
+[27/Jun/2026 20:25:36] "POST /api/v1/sales/ HTTP/1.1" 400 161
+[27/Jun/2026 20:25:58] "GET /api/v1/accounts/me/ HTTP/1.1" 200 775
+[27/Jun/2026 20:25:58] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:25:58] "GET /api/v1/products/?ordering=name&is_active=true HTTP/1.1" 200 21025
+[27/Jun/2026 20:26:01] "POST /api/v1/sales/ HTTP/1.1" 400 161
+[27/Jun/2026 20:26:41] "GET /api/v1/reports/cashier-performance/?date_from=2026-06-27&date_to=2026-06-27 HTTP/1.1" 200 164
+[27/Jun/2026 20:26:41] "GET /api/v1/cashier-shifts/?ordering=-opened_at HTTP/1.1" 200 528
+[27/Jun/2026 20:26:41] "GET /api/v1/reports/dashboard/ HTTP/1.1" 200 4621
+[27/Jun/2026 20:26:50] "GET /api/v1/accounts/me/ HTTP/1.1" 200 775
+[27/Jun/2026 20:26:51] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:26:51] "GET /api/v1/products/?ordering=name&is_active=true HTTP/1.1" 200 21025
+[27/Jun/2026 20:27:39] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:28:21] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:29:21] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:30:21] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:31:21] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:31:54] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:32:09] "GET /api/v1/accounts/me/ HTTP/1.1" 200 775
+[27/Jun/2026 20:32:09] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:32:09] "GET /api/v1/cashier-shifts/active/?branch=a77640d0-5275-4d32-ab10-8621c3f9e299 HTTP/1.1" 200 0
+[27/Jun/2026 20:32:09] "OPTIONS /api/v1/cashier-shifts/ HTTP/1.1" 200 0
+[27/Jun/2026 20:32:09] "GET /api/v1/cashier-shifts/active/?branch=a77640d0-5275-4d32-ab10-8621c3f9e299 HTTP/1.1" 200 0
+[27/Jun/2026 20:32:09] "GET /api/v1/products/?ordering=name&is_active=true HTTP/1.1" 200 21025
+[27/Jun/2026 20:32:10] "POST /api/v1/cashier-shifts/ HTTP/1.1" 201 464
+2026-06-27 20:32:10,493 ERROR django.request Internal Server Error: /api/v1/cashier-shifts/
+Traceback (most recent call last):
+  File "C:\Users\Windows\Desktop\indexcrm-master\.venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Windows\Desktop\indexcrm-master\.venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 360, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+sqlite3.OperationalError: database is locked
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Windows\Desktop\indexcrm-master\.venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Windows\Desktop\indexcrm-master\.venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Windows\Desktop\indexcrm-master\.venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\Windows\Desktop\indexcrm-master\.venv\Lib\site-packages\rest_framework\viewsets.py", line 125, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Windows\Desktop\indexcrm-master\.venv\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\Windows\Desktop\indexcrm-master\.venv\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Windows\Desktop\indexcrm-master\.venv\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\Windows\Desktop\indexcrm-master\.venv\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\Windows\Desktop\indexcrm-master\.venv\Lib\site-packages\drf_spectacular\drainage.py", line 207, in wrapped_method
+    return method(self, request, *args, **kwargs)
+  File "C:\Users\Windows\Desktop\indexcrm-master\.venv\Lib\site-packages\rest_framework\mixins.py", line 19, in create
+    self.perform_create(serializer)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\Windows\Desktop\indexcrm-master\apps\cashier\views.py", line 70, in perform_create
+    serializer.save()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\Windows\Desktop\indexcrm-master\.venv\Lib\site-packages\rest_framework\serializers.py", line 210, in save
+    self.instance = self.create(validated_data)
+                    ~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\Windows\Desktop\indexcrm-master\apps\cashier\serializers.py", line 65, in create
+    return open_cashier_shift(
+        cashier=request.user if request else None,
+        **validated_data,
+    )
+  File "C:\Users\Windows\AppData\Local\Python\pythoncore-3.14-64\Lib\contextlib.py", line 85, in inner
+    return func(*args, **kwds)
+  File "C:\Users\Windows\Desktop\indexcrm-master\apps\cashier\services\shifts.py", line 60, in open_cashier_shift
+    return CashierShift.objects.create(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        cashier=cashier,
+        ^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        opening_balance=Decimal(str(opening_balance)).quantize(MONEY_QUANT),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Windows\Desktop\indexcrm-master\.venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Windows\Desktop\indexcrm-master\.venv\Lib\site-packages\django\db\models\query.py", line 665, in create
+    obj.save(force_insert=True, using=self.db)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Windows\Desktop\indexcrm-master\.venv\Lib\site-packages\django\db\models\base.py", line 902, in save
+    self.save_base(
+    ~~~~~~~~~~~~~~^
+        using=using,
+        ^^^^^^^^^^^^
+    ...<2 lines>...
+        update_fields=update_fields,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Windows\Desktop\indexcrm-master\.venv\Lib\site-packages\django\db\models\base.py", line 1008, in save_base
+    updated = self._save_table(
+        raw,
+    ...<4 lines>...
+        update_fields,
+    )
+  File "C:\Users\Windows\Desktop\indexcrm-master\.venv\Lib\site-packages\django\db\models\base.py", line 1169, in _save_table
+    results = self._do_insert(
+        cls._base_manager, using, fields, returning_fields, raw
+    )
+  File "C:\Users\Windows\Desktop\indexcrm-master\.venv\Lib\site-packages\django\db\models\base.py", line 1210, in _do_insert
+    return manager._insert(
+           ~~~~~~~~~~~~~~~^
+        [self],
+        ^^^^^^^
+    ...<3 lines>...
+        raw=raw,
+        ^^^^^^^^
+    )
+    ^
+  File "C:\Users\Windows\Desktop\indexcrm-master\.venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Windows\Desktop\indexcrm-master\.venv\Lib\site-packages\django\db\models\query.py", line 1873, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Windows\Desktop\indexcrm-master\.venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1882, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Windows\Desktop\indexcrm-master\.venv\Lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Windows\Desktop\indexcrm-master\.venv\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Windows\Desktop\indexcrm-master\.venv\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "C:\Users\Windows\Desktop\indexcrm-master\.venv\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Windows\Desktop\indexcrm-master\.venv\Lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\Windows\Desktop\indexcrm-master\.venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Windows\Desktop\indexcrm-master\.venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 360, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+django.db.utils.OperationalError: database is locked
+[27/Jun/2026 20:32:10] "POST /api/v1/cashier-shifts/ HTTP/1.1" 500 237809
+[27/Jun/2026 20:32:13] "POST /api/v1/sales/ HTTP/1.1" 201 960
+[27/Jun/2026 20:32:13] "OPTIONS /api/v1/sales/fbe8a984-1c3b-48e5-bdf2-2ed01ee636b2/complete/ HTTP/1.1" 200 0
+[27/Jun/2026 20:32:14] "POST /api/v1/sales/fbe8a984-1c3b-48e5-bdf2-2ed01ee636b2/complete/ HTTP/1.1" 200 964
+[27/Jun/2026 20:32:14] "OPTIONS /api/v1/sales/fbe8a984-1c3b-48e5-bdf2-2ed01ee636b2/receipt/ HTTP/1.1" 200 0
+[27/Jun/2026 20:32:14] "GET /api/v1/sales/fbe8a984-1c3b-48e5-bdf2-2ed01ee636b2/receipt/ HTTP/1.1" 200 961
+[27/Jun/2026 20:33:09] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:33:17] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:33:50] "GET /api/v1/accounts/me/ HTTP/1.1" 200 775
+[27/Jun/2026 20:33:50] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:33:50] "GET /api/v1/products/?ordering=name&is_active=true HTTP/1.1" 200 21025
+[27/Jun/2026 20:34:50] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:35:50] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:36:46] "GET /api/v1/accounts/me/ HTTP/1.1" 200 775
+[27/Jun/2026 20:36:46] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:36:46] "GET /api/v1/products/?ordering=name&is_active=true HTTP/1.1" 200 21025
+[27/Jun/2026 20:36:48] "POST /api/v1/sales/ HTTP/1.1" 201 956
+[27/Jun/2026 20:36:48] "OPTIONS /api/v1/sales/6b881d2d-62fa-4bec-9b66-7be2f6d0501a/complete/ HTTP/1.1" 200 0
+[27/Jun/2026 20:36:48] "POST /api/v1/sales/6b881d2d-62fa-4bec-9b66-7be2f6d0501a/complete/ HTTP/1.1" 200 960
+[27/Jun/2026 20:36:48] "OPTIONS /api/v1/sales/6b881d2d-62fa-4bec-9b66-7be2f6d0501a/receipt/ HTTP/1.1" 200 0
+[27/Jun/2026 20:36:48] "GET /api/v1/sales/6b881d2d-62fa-4bec-9b66-7be2f6d0501a/receipt/ HTTP/1.1" 200 963
+[27/Jun/2026 20:37:46] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:38:46] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:39:46] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:40:46] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:41:46] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:42:46] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:43:46] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:44:20] "GET /api/v1/accounts/me/ HTTP/1.1" 401 172
+[27/Jun/2026 20:44:33] "POST /api/v1/auth/token/ HTTP/1.1" 200 582
+[27/Jun/2026 20:44:33] "GET /api/v1/accounts/me/ HTTP/1.1" 200 775
+[27/Jun/2026 20:44:33] "GET /api/v1/reports/cashier-performance/?date_from=2026-06-27&date_to=2026-06-27 HTTP/1.1" 200 325
+[27/Jun/2026 20:44:33] "GET /api/v1/cashier-shifts/?ordering=-opened_at HTTP/1.1" 200 993
+[27/Jun/2026 20:44:33] "GET /api/v1/reports/dashboard/ HTTP/1.1" 200 4620
+[27/Jun/2026 20:44:36] "GET /api/v1/accounts/me/ HTTP/1.1" 200 775
+[27/Jun/2026 20:44:36] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:44:36] "GET /api/v1/products/?ordering=name&is_active=true HTTP/1.1" 200 21025
+[27/Jun/2026 20:45:36] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:46:36] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:47:36] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:48:03] "GET /api/v1/accounts/me/ HTTP/1.1" 200 775
+[27/Jun/2026 20:48:03] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:48:03] "GET /api/v1/products/?ordering=name&is_active=true HTTP/1.1" 200 21025
+[27/Jun/2026 20:49:03] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:49:30] "GET /api/v1/accounts/me/ HTTP/1.1" 200 775
+[27/Jun/2026 20:49:30] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:49:30] "GET /api/v1/products/?ordering=name&is_active=true HTTP/1.1" 200 21025
+[27/Jun/2026 20:49:33] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:49:35] "GET /api/v1/accounts/me/ HTTP/1.1" 200 775
+[27/Jun/2026 20:49:35] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:49:37] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:49:50] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:50:20] "GET /api/v1/reports/cashier-performance/?date_from=2026-06-27&date_to=2026-06-27 HTTP/1.1" 200 325
+[27/Jun/2026 20:50:20] "GET /api/v1/cashier-shifts/?ordering=-opened_at HTTP/1.1" 200 993
+[27/Jun/2026 20:50:20] "GET /api/v1/reports/dashboard/ HTTP/1.1" 200 4620
+[27/Jun/2026 20:50:29] "POST /api/v1/auth/token/ HTTP/1.1" 200 582
+[27/Jun/2026 20:50:29] "GET /api/v1/accounts/me/ HTTP/1.1" 200 775
+[27/Jun/2026 20:50:54] "GET /api/v1/accounts/me/ HTTP/1.1" 200 775
+[27/Jun/2026 20:50:55] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:50:55] "GET /api/v1/products/?ordering=name&is_active=true HTTP/1.1" 200 21025
+[27/Jun/2026 20:50:55] "GET /api/v1/warehouses/?branch=a77640d0-5275-4d32-ab10-8621c3f9e299&is_active=true&ordering=name HTTP/1.1" 200 310
+[27/Jun/2026 20:50:55] "GET /api/v1/warehouses/?branch=a77640d0-5275-4d32-ab10-8621c3f9e299&is_active=true&ordering=name HTTP/1.1" 200 310
+[27/Jun/2026 20:50:55] "GET /api/v1/cashier-shifts/active/?branch=a77640d0-5275-4d32-ab10-8621c3f9e299 HTTP/1.1" 200 464
+[27/Jun/2026 20:50:55] "GET /api/v1/cashier-shifts/active/?branch=a77640d0-5275-4d32-ab10-8621c3f9e299 HTTP/1.1" 200 464
+[27/Jun/2026 20:51:07] "GET /api/v1/accounts/me/ HTTP/1.1" 200 775
+[27/Jun/2026 20:51:07] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:51:07] "GET /api/v1/warehouses/?branch=a77640d0-5275-4d32-ab10-8621c3f9e299&is_active=true&ordering=name HTTP/1.1" 200 310
+[27/Jun/2026 20:51:07] "GET /api/v1/warehouses/?branch=a77640d0-5275-4d32-ab10-8621c3f9e299&is_active=true&ordering=name HTTP/1.1" 200 310
+[27/Jun/2026 20:51:08] "GET /api/v1/accounts/me/ HTTP/1.1" 200 775
+[27/Jun/2026 20:51:08] "GET /api/v1/reports/cashier-performance/?date_from=2026-06-27&date_to=2026-06-27 HTTP/1.1" 200 325
+[27/Jun/2026 20:51:08] "GET /api/v1/cashier-shifts/?ordering=-opened_at HTTP/1.1" 200 993
+[27/Jun/2026 20:51:09] "GET /api/v1/reports/dashboard/ HTTP/1.1" 200 4620
+[27/Jun/2026 20:51:33] "POST /api/v1/auth/token/ HTTP/1.1" 200 582
+[27/Jun/2026 20:51:33] "GET /api/v1/accounts/me/ HTTP/1.1" 200 775
+[27/Jun/2026 20:51:37] "GET /api/v1/reports/cashier-performance/?date_from=2026-06-27&date_to=2026-06-27 HTTP/1.1" 200 325
+[27/Jun/2026 20:51:37] "GET /api/v1/cashier-shifts/?ordering=-opened_at HTTP/1.1" 200 993
+[27/Jun/2026 20:51:37] "GET /api/v1/reports/dashboard/ HTTP/1.1" 200 4620
+[27/Jun/2026 20:52:07] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:52:24] "POST /api/v1/auth/token/ HTTP/1.1" 200 582
+[27/Jun/2026 20:52:24] "GET /api/v1/accounts/me/ HTTP/1.1" 200 775
+[27/Jun/2026 20:52:28] "GET /api/v1/reports/cashier-performance/?date_from=2026-06-27&date_to=2026-06-27 HTTP/1.1" 200 325
+[27/Jun/2026 20:52:28] "GET /api/v1/cashier-shifts/?ordering=-opened_at HTTP/1.1" 200 993
+[27/Jun/2026 20:52:28] "GET /api/v1/reports/dashboard/ HTTP/1.1" 200 4620
+[27/Jun/2026 20:52:47] "GET /api/v1/accounts/me/ HTTP/1.1" 200 775
+[27/Jun/2026 20:52:48] "GET /api/v1/reports/daily-sales/?day=2026-06-27 HTTP/1.1" 200 198
+[27/Jun/2026 20:52:48] "GET /api/v1/reports/best-selling-products/?date_from=2026-05-31&date_to=2026-06-27&limit=10 HTTP/1.1" 200 1696
+[27/Jun/2026 20:52:48] "GET /api/v1/sales/?ordering=-sale_date HTTP/1.1" 200 38868
+[27/Jun/2026 20:52:52] "GET /api/v1/accounts/me/ HTTP/1.1" 200 775
+[27/Jun/2026 20:52:52] "GET /api/v1/reports/cashier-performance/?date_from=2026-06-27&date_to=2026-06-27 HTTP/1.1" 200 325
+[27/Jun/2026 20:52:52] "GET /api/v1/cashier-shifts/?ordering=-opened_at HTTP/1.1" 200 993
+[27/Jun/2026 20:52:52] "GET /api/v1/reports/dashboard/ HTTP/1.1" 200 4620
+[27/Jun/2026 20:53:07] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:53:36] "GET /api/v1/accounts/me/ HTTP/1.1" 200 775
+[27/Jun/2026 20:53:37] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:53:37] "GET /api/v1/warehouses/?branch=a77640d0-5275-4d32-ab10-8621c3f9e299&is_active=true&ordering=name HTTP/1.1" 200 310
+[27/Jun/2026 20:53:37] "GET /api/v1/products/?ordering=name&is_active=true HTTP/1.1" 200 21025
+[27/Jun/2026 20:53:37] "GET /api/v1/warehouses/?branch=a77640d0-5275-4d32-ab10-8621c3f9e299&is_active=true&ordering=name HTTP/1.1" 200 310
+[27/Jun/2026 20:53:37] "GET /api/v1/cashier-shifts/active/?branch=a77640d0-5275-4d32-ab10-8621c3f9e299 HTTP/1.1" 200 464
+[27/Jun/2026 20:53:37] "GET /api/v1/cashier-shifts/active/?branch=a77640d0-5275-4d32-ab10-8621c3f9e299 HTTP/1.1" 200 464
+[27/Jun/2026 20:54:07] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:54:37] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:55:32] "POST /api/v1/auth/token/ HTTP/1.1" 200 582
+[27/Jun/2026 20:55:32] "GET /api/v1/accounts/me/ HTTP/1.1" 200 775
+[27/Jun/2026 20:55:37] "GET /api/v1/reports/cashier-performance/?date_from=2026-06-27&date_to=2026-06-27 HTTP/1.1" 200 325
+[27/Jun/2026 20:55:37] "GET /api/v1/cashier-shifts/?ordering=-opened_at HTTP/1.1" 200 993
+[27/Jun/2026 20:55:38] "GET /api/v1/reports/dashboard/ HTTP/1.1" 200 4620
+[27/Jun/2026 20:56:52] "POST /api/v1/auth/token/ HTTP/1.1" 200 582
+[27/Jun/2026 20:56:52] "GET /api/v1/accounts/me/ HTTP/1.1" 200 775
+[27/Jun/2026 20:56:56] "GET /api/v1/reports/cashier-performance/?date_from=2026-06-27&date_to=2026-06-27 HTTP/1.1" 200 325
+[27/Jun/2026 20:56:56] "GET /api/v1/cashier-shifts/?ordering=-opened_at HTTP/1.1" 200 993
+[27/Jun/2026 20:56:56] "GET /api/v1/reports/dashboard/ HTTP/1.1" 200 4620
+[27/Jun/2026 20:56:59] "GET /api/v1/accounts/me/ HTTP/1.1" 200 775
+[27/Jun/2026 20:56:59] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:56:59] "GET /api/v1/warehouses/?branch=a77640d0-5275-4d32-ab10-8621c3f9e299&is_active=true&ordering=name HTTP/1.1" 200 310
+[27/Jun/2026 20:56:59] "GET /api/v1/products/?ordering=name&is_active=true HTTP/1.1" 200 21025
+[27/Jun/2026 20:56:59] "GET /api/v1/warehouses/?branch=a77640d0-5275-4d32-ab10-8621c3f9e299&is_active=true&ordering=name HTTP/1.1" 200 310
+[27/Jun/2026 20:56:59] "GET /api/v1/cashier-shifts/active/?branch=a77640d0-5275-4d32-ab10-8621c3f9e299 HTTP/1.1" 200 464
+[27/Jun/2026 20:56:59] "GET /api/v1/cashier-shifts/active/?branch=a77640d0-5275-4d32-ab10-8621c3f9e299 HTTP/1.1" 200 464
+[27/Jun/2026 20:57:59] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:58:59] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 20:59:59] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 21:00:59] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 21:01:59] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 21:02:59] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 21:03:59] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 21:04:59] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 21:05:59] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 21:06:17] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 21:06:17] "GET /api/v1/warehouses/?branch=a77640d0-5275-4d32-ab10-8621c3f9e299&is_active=true&ordering=name HTTP/1.1" 200 310
+[27/Jun/2026 21:06:17] "GET /api/v1/products/?ordering=name&is_active=true HTTP/1.1" 200 21025
+[27/Jun/2026 21:07:17] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 21:08:17] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 21:09:17] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 21:10:17] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 21:11:17] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 21:12:17] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 21:13:17] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 21:14:17] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 21:15:17] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 21:16:17] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 21:17:17] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 21:18:17] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 21:18:49] "GET / HTTP/1.1" 404 6899
+[27/Jun/2026 21:18:49] "GET /favicon.ico HTTP/1.1" 404 6950
+[27/Jun/2026 21:19:17] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 21:20:17] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 21:21:17] "GET /api/v1/health/ HTTP/1.1" 200 55
+C:\Users\Windows\Desktop\indexcrm-master\config\settings\base.py changed, reloading.
+2026-06-27 21:22:01,566 INFO django.utils.autoreload C:\Users\Windows\Desktop\indexcrm-master\config\settings\base.py changed, reloading.
+Watching for file changes with StatReloader
+2026-06-27 21:22:05,917 INFO django.utils.autoreload Watching for file changes with StatReloader
+C:\Users\Windows\Desktop\indexcrm-master\config\settings\base.py changed, reloading.
+2026-06-27 21:22:10,696 INFO django.utils.autoreload C:\Users\Windows\Desktop\indexcrm-master\config\settings\base.py changed, reloading.
+Watching for file changes with StatReloader
+2026-06-27 21:22:13,687 INFO django.utils.autoreload Watching for file changes with StatReloader
+C:\Users\Windows\Desktop\indexcrm-master\config\settings\local.py changed, reloading.
+2026-06-27 21:22:15,893 INFO django.utils.autoreload C:\Users\Windows\Desktop\indexcrm-master\config\settings\local.py changed, reloading.
+Watching for file changes with StatReloader
+2026-06-27 21:22:18,661 INFO django.utils.autoreload Watching for file changes with StatReloader
+[27/Jun/2026 21:22:50] "GET / HTTP/1.1" 404 6899
+[27/Jun/2026 21:22:52] "GET / HTTP/1.1" 404 6899
+[27/Jun/2026 21:23:17] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 21:24:17] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 21:24:24] "OPTIONS /api/v1/auth/token/ HTTP/1.1" 200 0
+C:\Users\Windows\Desktop\indexcrm-master\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 23 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+C:\Users\Windows\Desktop\indexcrm-master\.venv\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 23 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+[27/Jun/2026 21:24:25] "POST /api/v1/auth/token/ HTTP/1.1" 200 582
+[27/Jun/2026 21:24:25] "OPTIONS /api/v1/accounts/me/ HTTP/1.1" 200 0
+[27/Jun/2026 21:24:25] "GET /api/v1/accounts/me/ HTTP/1.1" 200 775
+[27/Jun/2026 21:24:30] "OPTIONS /api/v1/reports/dashboard/ HTTP/1.1" 200 0
+[27/Jun/2026 21:24:30] "OPTIONS /api/v1/reports/cashier-performance/?date_from=2026-06-27&date_to=2026-06-27 HTTP/1.1" 200 0
+[27/Jun/2026 21:24:30] "OPTIONS /api/v1/cashier-shifts/?ordering=-opened_at HTTP/1.1" 200 0
+[27/Jun/2026 21:24:30] "GET /api/v1/reports/cashier-performance/?date_from=2026-06-27&date_to=2026-06-27 HTTP/1.1" 200 325
+[27/Jun/2026 21:24:30] "GET /api/v1/cashier-shifts/?ordering=-opened_at HTTP/1.1" 200 993
+[27/Jun/2026 21:24:30] "GET /api/v1/reports/dashboard/ HTTP/1.1" 200 4620
+[27/Jun/2026 21:24:50] "POST /api/v1/auth/token/ HTTP/1.1" 200 582
+[27/Jun/2026 21:24:50] "GET /api/v1/accounts/me/ HTTP/1.1" 200 775
+[27/Jun/2026 21:24:55] "GET /api/v1/reports/cashier-performance/?date_from=2026-06-27&date_to=2026-06-27 HTTP/1.1" 200 325
+[27/Jun/2026 21:24:55] "GET /api/v1/cashier-shifts/?ordering=-opened_at HTTP/1.1" 200 993
+[27/Jun/2026 21:24:55] "GET /api/v1/reports/dashboard/ HTTP/1.1" 200 4620
+[27/Jun/2026 21:25:17] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 21:26:17] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 21:26:58] "OPTIONS /api/v1/auth/token/ HTTP/1.1" 200 0
+[27/Jun/2026 21:26:59] "POST /api/v1/auth/token/ HTTP/1.1" 401 63
+[27/Jun/2026 21:27:22] "POST /api/v1/auth/token/ HTTP/1.1" 200 582
+[27/Jun/2026 21:27:22] "GET /api/v1/accounts/me/ HTTP/1.1" 200 775
+[27/Jun/2026 21:27:26] "GET /api/v1/reports/cashier-performance/?date_from=2026-06-27&date_to=2026-06-27 HTTP/1.1" 200 325
+[27/Jun/2026 21:27:26] "GET /api/v1/cashier-shifts/?ordering=-opened_at HTTP/1.1" 200 993
+[27/Jun/2026 21:27:26] "GET /api/v1/reports/dashboard/ HTTP/1.1" 200 4620
+[27/Jun/2026 21:31:27] "OPTIONS /api/v1/accounts/me/ HTTP/1.1" 200 0
+[27/Jun/2026 21:31:27] "GET /api/v1/accounts/me/ HTTP/1.1" 200 775
+[27/Jun/2026 21:31:27] "OPTIONS /api/v1/products/?ordering=name&is_active=true HTTP/1.1" 200 0
+[27/Jun/2026 21:31:27] "OPTIONS /api/v1/warehouses/?branch=a77640d0-5275-4d32-ab10-8621c3f9e299&is_active=true&ordering=name HTTP/1.1" 200 0
+[27/Jun/2026 21:31:27] "OPTIONS /api/v1/warehouses/?branch=a77640d0-5275-4d32-ab10-8621c3f9e299&is_active=true&ordering=name HTTP/1.1" 200 0
+[27/Jun/2026 21:31:27] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 21:31:27] "GET /api/v1/warehouses/?branch=a77640d0-5275-4d32-ab10-8621c3f9e299&is_active=true&ordering=name HTTP/1.1" 200 310
+[27/Jun/2026 21:31:27] "GET /api/v1/products/?ordering=name&is_active=true HTTP/1.1" 200 21025
+[27/Jun/2026 21:31:27] "OPTIONS /api/v1/cashier-shifts/active/?branch=a77640d0-5275-4d32-ab10-8621c3f9e299 HTTP/1.1" 200 0
+[27/Jun/2026 21:31:27] "GET /api/v1/warehouses/?branch=a77640d0-5275-4d32-ab10-8621c3f9e299&is_active=true&ordering=name HTTP/1.1" 200 310
+[27/Jun/2026 21:31:27] "GET /api/v1/cashier-shifts/active/?branch=a77640d0-5275-4d32-ab10-8621c3f9e299 HTTP/1.1" 200 464
+[27/Jun/2026 21:31:27] "GET /api/v1/cashier-shifts/active/?branch=a77640d0-5275-4d32-ab10-8621c3f9e299 HTTP/1.1" 200 464
+[27/Jun/2026 21:31:43] "OPTIONS /api/v1/auth/token/ HTTP/1.1" 200 0
+[27/Jun/2026 21:31:45] "POST /api/v1/auth/token/ HTTP/1.1" 200 582
+[27/Jun/2026 21:31:45] "GET /api/v1/accounts/me/ HTTP/1.1" 200 775
+[27/Jun/2026 21:31:50] "OPTIONS /api/v1/reports/dashboard/ HTTP/1.1" 200 0
+[27/Jun/2026 21:31:50] "OPTIONS /api/v1/cashier-shifts/?ordering=-opened_at HTTP/1.1" 200 0
+[27/Jun/2026 21:31:50] "OPTIONS /api/v1/reports/cashier-performance/?date_from=2026-06-27&date_to=2026-06-27 HTTP/1.1" 200 0
+[27/Jun/2026 21:31:50] "GET /api/v1/cashier-shifts/?ordering=-opened_at HTTP/1.1" 200 993
+[27/Jun/2026 21:31:50] "GET /api/v1/reports/cashier-performance/?date_from=2026-06-27&date_to=2026-06-27 HTTP/1.1" 200 325
+[27/Jun/2026 21:31:50] "GET /api/v1/reports/dashboard/ HTTP/1.1" 200 4620
+[27/Jun/2026 21:31:54] "GET /api/v1/accounts/me/ HTTP/1.1" 200 775
+[27/Jun/2026 21:31:54] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 21:31:54] "GET /api/v1/warehouses/?branch=a77640d0-5275-4d32-ab10-8621c3f9e299&is_active=true&ordering=name HTTP/1.1" 200 310
+[27/Jun/2026 21:31:54] "GET /api/v1/products/?ordering=name&is_active=true HTTP/1.1" 200 21025
+[27/Jun/2026 21:31:54] "GET /api/v1/warehouses/?branch=a77640d0-5275-4d32-ab10-8621c3f9e299&is_active=true&ordering=name HTTP/1.1" 200 310
+[27/Jun/2026 21:31:54] "GET /api/v1/cashier-shifts/active/?branch=a77640d0-5275-4d32-ab10-8621c3f9e299 HTTP/1.1" 200 464
+[27/Jun/2026 21:31:54] "GET /api/v1/cashier-shifts/active/?branch=a77640d0-5275-4d32-ab10-8621c3f9e299 HTTP/1.1" 200 464
+[27/Jun/2026 21:32:00] "OPTIONS /api/v1/sales/ HTTP/1.1" 200 0
+[27/Jun/2026 21:32:01] "POST /api/v1/sales/ HTTP/1.1" 400 45
+[27/Jun/2026 21:32:54] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 21:32:58] "POST /api/v1/sales/ HTTP/1.1" 400 45
+[27/Jun/2026 21:33:01] "POST /api/v1/sales/ HTTP/1.1" 400 45
+[27/Jun/2026 21:33:01] "POST /api/v1/sales/ HTTP/1.1" 400 45
+[27/Jun/2026 21:33:01] "POST /api/v1/sales/ HTTP/1.1" 400 45
+[27/Jun/2026 21:33:01] "POST /api/v1/sales/ HTTP/1.1" 400 45
+[27/Jun/2026 21:33:01] "POST /api/v1/sales/ HTTP/1.1" 400 45
+[27/Jun/2026 21:33:02] "POST /api/v1/sales/ HTTP/1.1" 400 45
+[27/Jun/2026 21:33:05] "OPTIONS /api/v1/products/?search=sa&ordering=name&is_active=true HTTP/1.1" 200 0
+[27/Jun/2026 21:33:05] "GET /api/v1/products/?search=sa&ordering=name&is_active=true HTTP/1.1" 200 6721
+[27/Jun/2026 21:33:07] "GET /api/v1/products/?ordering=name&is_active=true HTTP/1.1" 200 21025
+[27/Jun/2026 21:33:13] "GET /api/v1/accounts/me/ HTTP/1.1" 200 775
+[27/Jun/2026 21:33:13] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 21:33:13] "GET /api/v1/warehouses/?branch=a77640d0-5275-4d32-ab10-8621c3f9e299&is_active=true&ordering=name HTTP/1.1" 200 310
+[27/Jun/2026 21:33:13] "GET /api/v1/products/?ordering=name&is_active=true HTTP/1.1" 200 21025
+[27/Jun/2026 21:33:13] "GET /api/v1/warehouses/?branch=a77640d0-5275-4d32-ab10-8621c3f9e299&is_active=true&ordering=name HTTP/1.1" 200 310
+[27/Jun/2026 21:33:16] "POST /api/v1/sales/ HTTP/1.1" 201 956
+[27/Jun/2026 21:33:16] "OPTIONS /api/v1/sales/8aad8c0f-c01b-4c25-a104-d4eb5e63d289/complete/ HTTP/1.1" 200 0
+[27/Jun/2026 21:33:17] "POST /api/v1/sales/8aad8c0f-c01b-4c25-a104-d4eb5e63d289/complete/ HTTP/1.1" 200 960
+[27/Jun/2026 21:33:17] "OPTIONS /api/v1/sales/8aad8c0f-c01b-4c25-a104-d4eb5e63d289/receipt/ HTTP/1.1" 200 0
+[27/Jun/2026 21:33:17] "GET /api/v1/sales/8aad8c0f-c01b-4c25-a104-d4eb5e63d289/receipt/ HTTP/1.1" 200 956
+[27/Jun/2026 21:33:28] "GET /api/v1/accounts/me/ HTTP/1.1" 200 775
+[27/Jun/2026 21:33:28] "GET /api/v1/health/ HTTP/1.1" 200 55
+[27/Jun/2026 21:33:28] "GET /api/v1/products/?ordering=name&is_active=true HTTP/1.1" 200 21025
+[27/Jun/2026 21:33:32] "POST /api/v1/sales/ HTTP/1.1" 201 961
+[27/Jun/2026 21:33:32] "OPTIONS /api/v1/sales/07cb0aff-278c-4849-b4cd-19413005332e/complete/ HTTP/1.1" 200 0
+[27/Jun/2026 21:33:32] "POST /api/v1/sales/07cb0aff-278c-4849-b4cd-19413005332e/complete/ HTTP/1.1" 200 965
+[27/Jun/2026 21:33:32] "OPTIONS /api/v1/sales/07cb0aff-278c-4849-b4cd-19413005332e/receipt/ HTTP/1.1" 200 0
+[27/Jun/2026 21:33:32] "GET /api/v1/sales/07cb0aff-278c-4849-b4cd-19413005332e/receipt/ HTTP/1.1" 200 973
